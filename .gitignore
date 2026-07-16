@@ -25,6 +25,7 @@ yarn-error.log*
 out/
 build/
 dist/
+*.zip
 
 # plasmo
 .plasmo
@@ -57,4 +58,5 @@ comparison_result.txt
 # OS generated files
 Thumbs.db
 .DS_Store
+._*
 .codelf/
