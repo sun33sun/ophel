@@ -6,6 +6,7 @@ import type { PlasmoCSConfig, PlasmoMountShadowHost } from "plasmo"
 import React from "react"
 
 import { App } from "~components/App"
+import { scheduleBuildExpiration } from "~utils/build-expiration"
 import { applyOphelPlatformFontClass } from "~utils/font"
 
 export const config: PlasmoCSConfig = {
@@ -86,6 +87,7 @@ export const mountShadowHost: PlasmoMountShadowHost = ({
   mountState: _mountState,
 }) => {
   const hostname = window.location.hostname
+  scheduleBuildExpiration(shadowHost)
   applyOphelPlatformFontClass(shadowHost)
   if (hostname.includes("chatglm.cn")) {
     shadowHost.classList.add("gh-site-chatglm")

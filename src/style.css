@@ -35,6 +35,32 @@
   text-align: left;
 }
 
+/* 构建产物到期后，将扩展宿主和顶层 UI 永久限制在 1px。 */
+:host([data-ophel-build-expired]) {
+  display: block !important;
+  width: 1px !important;
+  min-width: 1px !important;
+  max-width: 1px !important;
+  height: 1px !important;
+  min-height: 1px !important;
+  max-height: 1px !important;
+  overflow: hidden !important;
+  contain: strict !important;
+  pointer-events: none !important;
+}
+
+:host([data-ophel-build-expired]) .gh-root {
+  width: 1px !important;
+  min-width: 1px !important;
+  max-width: 1px !important;
+  height: 1px !important;
+  min-height: 1px !important;
+  max-height: 1px !important;
+  overflow: hidden !important;
+  contain: strict !important;
+  pointer-events: none !important;
+}
+
 .gh-root {
   position: fixed;
   z-index: 9999;
