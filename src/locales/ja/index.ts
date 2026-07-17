@@ -1,15 +1,12 @@
 export const ja = {
-  panelTitle: "Ophel",
+  panelTitle: "morty",
 
   // Disclaimer Modal
   welcomeSlogan: "AIの恩恵を、もっと身近に",
   disclaimerTitle: "免責事項",
   disclaimerText:
-    "本拡張機能は汎用ツールであり、特定のサイトのすべての独自機能をサポートしているわけではありません。サードパーティのページ構造に依存しているため、アップデートにより機能が制限された場合は、GitHub Issuesから報告してください。速やかに修正対応いたします。",
-  disclaimerWarning:
-    "サードパーティサイトの仕様変更による問題について、ストアでの低評価レビューはご遠慮ください。ご理解とご協力をお願いいたします！",
-  communityMotto: "早く行きたければ、一人で行け。遠くへ行きたければ、みんなで行け。",
-  welcomeJoin: "Ophelへようこそ",
+    "本拡張機能は汎用ツールであり、特定のサイトのすべての独自機能をサポートしているわけではありません。サードパーティのページ構造が変更されると、機能に影響が出る場合があります。",
+  welcomeJoin: "mortyへようこそ",
   agreeButton: "理解し同意する",
 
   tabPrompts: "プロンプト",
@@ -24,7 +21,7 @@ export const ja = {
   navFeatures: "機能",
   navPermissions: "権限管理",
   navBackup: "データ管理",
-  navAbout: "Ophelについて",
+  navAbout: "mortyについて",
 
   // ======== Options Page Titles & Descriptions ========
   // Site Settings
@@ -148,21 +145,11 @@ export const ja = {
   projectLinks: "プロジェクトリンク",
   githubRepository: "GitHub リポジトリ",
   githubDesc: "ソースコードの確認、バグ報告、貢献はこちら",
-  giveStar: "GitHubでスターを送る",
   projectWebsite: "公式サイト",
   websiteDesc: "ドキュメントやガイドなどを確認",
   visitWebsite: "サイトを訪問",
-  rateAndReview: "Ophelを応援",
-  rateDesc:
-    "Ophelを気に入っていただけましたら、ストアで5つ星評価をお願いします！開発の励みになります。",
   communityAndSupport: "コミュニティとサポート",
 
-  chromeStore: "Chrome ストア",
-  firefoxAddons: "Firefox アドオン",
-  edgeAddons: "Edge アドオン",
-  greasyFork: "Greasy Fork",
-  scriptCat: "ScriptCat",
-  reviewBtn: "レビュー",
   starBtn: "スター",
   credits: "クレジット",
   devAndMaintain: "開発・メンテナンス",
@@ -473,10 +460,10 @@ export const ja = {
   quickQuoteChainQueueSource: "Chain: {title} · {index}/{total}",
   quickQuoteSettingsTitle: "選択範囲の引用",
   quickQuoteSettingsDesc:
-    "対応サイトで Ophel の選択範囲引用ポップオーバーを表示するかを制御します。",
-  quickQuoteEnabledLabel: "Ophel 選択範囲引用",
+    "対応サイトで morty の選択範囲引用ポップオーバーを表示するかを制御します。",
+  quickQuoteEnabledLabel: "morty 選択範囲引用",
   quickQuoteEnabledDesc:
-    "有効にすると、対応サイトでテキスト選択後に Ophel の引用ポップオーバーを表示します。ネイティブ引用ポップオーバーがあるサイトはサイト側に任せます。",
+    "有効にすると、対応サイトでテキスト選択後に morty の引用ポップオーバーを表示します。ネイティブ引用ポップオーバーがあるサイトはサイト側に任せます。",
   copied: "クリップボードにコピーしました",
   cleared: "内容を消去しました",
   refreshed: "更新しました",
@@ -541,7 +528,7 @@ export const ja = {
   themeSettingsDesc: "ライトモードとダークモードのプリセットを選択",
   syncNativePageThemeLabel: "ネイティブページカラーを同期",
   syncNativePageThemeDesc:
-    "サイトのライト/ダークモードは常に Ophel に追従します。オンにすると、一部のネイティブ要素の色も同期して調整します（一部のサイトでのみ有効）。",
+    "サイトのライト/ダークモードは常に morty に追従します。オンにすると、一部のネイティブ要素の色も同期して調整します（一部のサイトでのみ有効）。",
   themeLight: "ライト",
   themeSystem: "システム",
   customCSS: "カスタムスタイル",
@@ -643,7 +630,7 @@ export const ja = {
   enablePageWidth: "ページ幅の拡張を有効化",
   panelAvoidanceTitle: "スマート回避",
   betaBadge: "Beta",
-  panelAvoidanceLabel: "Ophel パネルを避ける",
+  panelAvoidanceLabel: "morty パネルを避ける",
   panelAvoidanceDesc:
     "パネル表示中に現在のサイトのコンテンツ領域を自動調整します。狭い画面では自動的に無効になります。",
   widthValue: "幅",
@@ -1615,12 +1602,12 @@ export const ja = {
     "免責事項、広告、ダウンロードボタンなどの不要な要素を非表示にして、よりクリーンなインターフェースを実現します（各サイトごとに個別に設定）",
   extensionUpdateNoticeKicker: "拡張機能を更新しました",
   extensionUpdateNotice:
-    "Ophel Atlas が更新されました。最新バージョンを引き続き使うには、このページを再読み込みしてください。",
+    "morty が更新されました。最新バージョンを引き続き使うには、このページを再読み込みしてください。",
   extensionUpdateNoticeWithVersion:
-    "Ophel Atlas が v{version} に更新されました。最新バージョンを引き続き使うには、このページを再読み込みしてください。",
+    "morty が v{version} に更新されました。最新バージョンを引き続き使うには、このページを再読み込みしてください。",
   extensionUpdateNoticeAction: "ページを再読み込み",
   releaseNotesKicker: "新着情報",
-  releaseNotesTitle: "Ophel Atlas v{version}",
+  releaseNotesTitle: "morty v{version}",
   releaseNotesPublishedOn: "{date} リリース",
   releaseNotesOpen: "新着情報",
   releaseNotesViewFull: "完全な更新履歴を見る",
@@ -1671,7 +1658,4 @@ export const ja = {
   discordDesc:
     "コミュニティに参加して、他のユーザーと交流したり、フィードバックを提供したり、最新情報を入手したりできます",
   joinDiscord: "グループに参加",
-  kofiSupport: "Buy Me a Coffee",
-  kofiDesc: "Ophel がお役に立ちましたら、開発者を支援するためにコーヒーを奢ることをご検討ください",
-  kofiBtn: "Ko-fi で支援",
 }

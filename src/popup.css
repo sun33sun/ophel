@@ -433,7 +433,7 @@ body {
   flex-shrink: 0;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   padding: 10px 16px 14px;
   border-top: 1px solid var(--popup-border);
   background: var(--popup-bg);
@@ -448,119 +448,6 @@ body {
   width: 40px;
 }
 
-.popup-footer-actions {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  flex: 1;
-  justify-content: center;
-}
-
-.popup-action-pill {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 4px;
-  border: none;
-  border-radius: 14px;
-  padding: 5px 12px;
-  cursor: pointer;
-  font-size: 11px;
-  font-weight: 500;
-  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
-  color: white;
-  white-space: nowrap;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-  position: relative;
-  opacity: 0.85;
-}
-
-.popup-action-pill.icon-only {
-  padding: 0;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.popup-action-pill:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
-  filter: brightness(1.05);
-  opacity: 1;
-}
-
-.popup-action-pill.review-btn {
-  background: rgba(66, 133, 244, 0.08);
-  color: #4285f4;
-  width: 32px;
-  height: 32px;
-  box-shadow: 0 3px 6px rgba(66, 133, 244, 0.12);
-}
-
-.popup-action-pill.review-btn > svg {
-  width: 18px;
-  height: 18px;
-}
-
-.popup-action-pill.review-btn:hover {
-  background: rgba(66, 133, 244, 0.12);
-  box-shadow: 0 4px 8px rgba(66, 133, 244, 0.16);
-  filter: none;
-}
-
-.star-btn {
-  background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
-  width: 30px;
-  height: 30px;
-  box-shadow: 0 3px 6px rgba(234, 88, 12, 0.25);
-}
-
-.discord-btn {
-  background: transparent;
-  color: #5865f2;
-  box-shadow: none;
-}
-.discord-btn:hover {
-  background: rgba(88, 101, 242, 0.1);
-  color: #4752c4;
-  box-shadow: none;
-  filter: none;
-}
-
-.kofi-btn {
-  background: linear-gradient(135deg, #ff7e67 0%, #ff5e5b 100%);
-  width: 30px;
-  height: 30px;
-  box-shadow: 0 3px 6px rgba(255, 94, 91, 0.25);
-}
-.kofi-btn:hover {
-  background: linear-gradient(135deg, #ff9481 0%, #e04e4b 100%);
-}
-
-.popup-footer-links {
-  flex: none;
-  width: 40px;
-  display: flex;
-  justify-content: flex-end;
-}
-
-.popup-feedback-link {
-  font-size: 11px;
-  color: var(--popup-text-secondary);
-  text-decoration: none;
-  transition: color 0.2s;
-  opacity: 0.7;
-  display: flex;
-  align-items: center;
-}
-.popup-feedback-link:hover {
-  color: var(--popup-text);
-  opacity: 1;
-}
 .popup-toast {
   position: fixed;
   bottom: 16px;

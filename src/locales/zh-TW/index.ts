@@ -1,13 +1,11 @@
 export const zhTW = {
-  panelTitle: "Ophel",
+  panelTitle: "morty",
 
   // 免責聲明彈窗
   welcomeSlogan: "AI 之益，觸手可及",
   disclaimerTitle: "聲明",
   disclaimerText:
-    "本插件為一般輔助工具，無法涵蓋特定站點的所有獨有功能。插件依賴第三方站點的頁面結構和排版，若原網站更新導致功能失效，請前往 GitHub 提交 Issue 回報，我們將儘快修復。",
-  disclaimerWarning: "請勿因第三方站點改版導致的問題在應用商店給予負評，感謝您的理解與支持！",
-  communityMotto: "一個人可以走得很快，但一群人可以走得更遠。",
+    "本插件為一般輔助工具，無法涵蓋特定站點的所有獨有功能。第三方站點的頁面結構和排版發生變化時，部分功能可能受到影響。",
   welcomeJoin: "歡迎",
   agreeButton: "我已知曉並同意",
 
@@ -87,20 +85,11 @@ export const zhTW = {
   projectLinks: "專案連結",
   githubRepository: "GitHub 儲存庫",
   githubDesc: "檢視原始碼、提交問題或參與專案開發",
-  giveStar: "按個 Star",
   projectWebsite: "專案官網",
   websiteDesc: "檢視詳細文件、使用指南和更多資訊",
   visitWebsite: "前往官網",
-  rateAndReview: "好評鼓勵",
-  rateDesc: "如果您喜歡 Ophel，請在應用商店給我們一個五星好評，這是我們更新的最大動力！",
   communityAndSupport: "社群與支援",
 
-  chromeStore: "Chrome 商店",
-  firefoxAddons: "Firefox 擴充功能",
-  edgeAddons: "Edge 擴充功能",
-  greasyFork: "Greasy Fork",
-  scriptCat: "ScriptCat",
-  reviewBtn: "評分",
   starBtn: "Star",
   credits: "版權與致謝",
 
@@ -335,10 +324,10 @@ export const zhTW = {
   quickQuoteReply: "引用回覆",
   quickQuoteChainQueueSource: "Chain: {title} · {index}/{total}",
   quickQuoteSettingsTitle: "選區引用",
-  quickQuoteSettingsDesc: "控制 Ophel 是否在相容網站顯示選區引用浮層。",
-  quickQuoteEnabledLabel: "Ophel 選區引用",
+  quickQuoteSettingsDesc: "控制 morty 是否在相容網站顯示選區引用浮層。",
+  quickQuoteEnabledLabel: "morty 選區引用",
   quickQuoteEnabledDesc:
-    "開啟後，相容網站選取文字會顯示 Ophel 引用浮層；已有原生引用浮層的網站會自動交由網站處理。",
+    "開啟後，相容網站選取文字會顯示 morty 引用浮層；已有原生引用浮層的網站會自動交由網站處理。",
   copied: "已複製到剪貼簿",
   cleared: "已清除內容",
   refreshed: "已刷新",
@@ -411,7 +400,7 @@ export const zhTW = {
   themeSettingsDesc: "選擇淺色和深色模式下使用的主題預設",
   syncNativePageThemeLabel: "同步原生頁面顏色",
   syncNativePageThemeDesc:
-    "目前網站的明暗模式會始終跟隨 Ophel；開啟後還會同步調整部分原生元素顏色（僅對部分站點生效）",
+    "目前網站的明暗模式會始終跟隨 morty；開啟後還會同步調整部分原生元素顏色（僅對部分站點生效）",
   themePresetsTab: "主題預設",
   customStylesTab: "自定義樣式",
   pleaseEnterStyleName: "請輸入樣式名稱",
@@ -505,7 +494,7 @@ export const zhTW = {
   enablePageWidth: "啟用頁面加寬",
   panelAvoidanceTitle: "智慧避讓",
   betaBadge: "Beta",
-  panelAvoidanceLabel: "避讓 Ophel 面板",
+  panelAvoidanceLabel: "避讓 morty 面板",
   panelAvoidanceDesc: "面板展開時自動調整目前站點的內容區域，減少遮擋；窄螢幕裝置會自動停用。",
   widthValue: "寬度值",
   widthUnit: "單位",
@@ -1572,12 +1561,12 @@ export const zhTW = {
   cleanModeDesc:
     "隱藏頁面中的免責聲明、廣告、下載按鈕等冗餘元素，獲得更乾淨的介面（每個站點獨立配置）",
   extensionUpdateNoticeKicker: "外掛已更新",
-  extensionUpdateNotice: "Ophel Atlas 已更新。重新整理目前頁面後即可繼續使用最新版本。",
+  extensionUpdateNotice: "morty 已更新。重新整理目前頁面後即可繼續使用最新版本。",
   extensionUpdateNoticeWithVersion:
-    "Ophel Atlas 已更新至 v{version}。重新整理目前頁面後即可繼續使用最新版本。",
+    "morty 已更新至 v{version}。重新整理目前頁面後即可繼續使用最新版本。",
   extensionUpdateNoticeAction: "重新整理頁面",
   releaseNotesKicker: "版本更新",
-  releaseNotesTitle: "Ophel Atlas v{version} 更新",
+  releaseNotesTitle: "morty v{version} 更新",
   releaseNotesPublishedOn: "發佈於 {date}",
   releaseNotesOpen: "查看更新日誌",
   releaseNotesViewFull: "查看完整更新日誌",
@@ -1623,7 +1612,4 @@ export const zhTW = {
   discordCommunity: "Discord 社群",
   discordDesc: "加入社群，與其他用戶交流、反饋問題、獲取最新動態",
   joinDiscord: "加入群組",
-  kofiSupport: "Buy Me a Coffee",
-  kofiDesc: "如果 Ophel 對你有幫助，請考慮贊助一杯咖啡支持開發者",
-  kofiBtn: "贊助支持",
 }

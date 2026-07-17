@@ -1,15 +1,12 @@
 export const es = {
-  panelTitle: "Ophel",
+  panelTitle: "morty",
 
   // Disclaimer Modal
   welcomeSlogan: "La IA a su alcance",
   disclaimerTitle: "Aviso Legal",
   disclaimerText:
-    "Esta extensión es una herramienta de uso general y es posible que no admita todas las funciones exclusivas de sitios específicos. Depende de las estructuras de páginas de terceros; si las actualizaciones interrumpen la funcionalidad, por favor infórmenos a través de GitHub Issues para una pronta solución.",
-  disclaimerWarning:
-    "Por favor, no deje reseñas negativas en la tienda por problemas causados por cambios en sitios de terceros. ¡Gracias por su comprensión y apoyo!",
-  communityMotto: "Si quieres ir rápido, ve solo. Si quieres ir lejos, ve acompañado.",
-  welcomeJoin: "Bienvenido a Ophel",
+    "Esta extensión es una herramienta de uso general y es posible que no admita todas las funciones exclusivas de sitios específicos. Los cambios en las estructuras de páginas de terceros pueden afectar a su funcionamiento.",
+  welcomeJoin: "Bienvenido a morty",
   agreeButton: "Entiendo y Acepto",
 
   tabPrompts: "Indicaciones",
@@ -145,23 +142,14 @@ export const es = {
   projectLinks: "Enlaces del Proyecto",
   githubRepository: "Repositorio de GitHub",
   githubDesc: "Código fuente, reportes o contribuir",
-  giveStar: "Dar Estrella en GitHub",
   projectWebsite: "Sitio Oficial",
   websiteDesc: "Documentación y guías",
   visitWebsite: "Visitar Web",
-  rateAndReview: "¿Te gusta Ophel?",
-  rateDesc: "Si te gusta Ophel, ¡por favor califícanos con 5 estrellas! Nos ayuda mucho.",
-  chromeStore: "Chrome Store",
-  firefoxAddons: "Complemento de Firefox",
-  edgeAddons: "Complemento de Edge",
-  greasyFork: "Greasy Fork",
-  scriptCat: "ScriptCat",
-  reviewBtn: "Calificar",
   starBtn: "Star",
   credits: "Créditos",
   devAndMaintain: "Desarrollo y mantenimiento",
   creditsDesc:
-    "Gracias a todos los contribuyentes. Ophel se basa en excelentes proyectos de código abierto.",
+    "Gracias a todos los contribuyentes. morty se basa en excelentes proyectos de código abierto.",
   privacyTitle: "Privacidad",
   reportIssue: "Reportar Problema",
   changelog: "Cambios",
@@ -469,10 +457,10 @@ export const es = {
   quickQuoteChainQueueSource: "Chain: {title} · {index}/{total}",
   quickQuoteSettingsTitle: "Cita de selección",
   quickQuoteSettingsDesc:
-    "Controla si Ophel muestra su panel de cita de selección en sitios compatibles.",
-  quickQuoteEnabledLabel: "Cita de selección Ophel",
+    "Controla si morty muestra su panel de cita de selección en sitios compatibles.",
+  quickQuoteEnabledLabel: "Cita de selección morty",
   quickQuoteEnabledDesc:
-    "Al activarlo, los sitios compatibles muestran el panel de cita de Ophel tras seleccionar texto. Los sitios con panel de cita nativo quedan a cargo del sitio.",
+    "Al activarlo, los sitios compatibles muestran el panel de cita de morty tras seleccionar texto. Los sitios con panel de cita nativo quedan a cargo del sitio.",
   copied: "Copiado al portapapeles",
   cleared: "Limpio",
   refreshed: "Actualizado",
@@ -531,7 +519,7 @@ export const es = {
   themeSettingsDesc: "Elegir estilos claro/oscuro",
   syncNativePageThemeLabel: "Sincronizar colores nativos de la página",
   syncNativePageThemeDesc:
-    "El modo claro/oscuro del sitio siempre sigue a Ophel. Activa esto para ajustar también algunos colores de elementos nativos (solo funciona en algunos sitios).",
+    "El modo claro/oscuro del sitio siempre sigue a morty. Activa esto para ajustar también algunos colores de elementos nativos (solo funciona en algunos sitios).",
   themeLight: "Claro",
   themeSystem: "Sistema",
   customCSS: "Estilos CSS",
@@ -632,7 +620,7 @@ export const es = {
   enablePageWidth: "Activar Ampliación",
   panelAvoidanceTitle: "Evitación inteligente",
   betaBadge: "Beta",
-  panelAvoidanceLabel: "Evitar el panel de Ophel",
+  panelAvoidanceLabel: "Evitar el panel de morty",
   panelAvoidanceDesc:
     "Ajusta automáticamente el área de contenido del sitio actual mientras el panel está abierto; se desactiva en pantallas estrechas.",
   widthValue: "Ancho",
@@ -1609,12 +1597,12 @@ Dame el código y luego un resumen de mejoras.`,
     "Oculte avisos legales, anuncios, botones de descarga y otros elementos innecesarios para una interfaz más limpia (configurado de forma independiente para cada sitio)",
   extensionUpdateNoticeKicker: "Extensión actualizada",
   extensionUpdateNotice:
-    "Ophel Atlas se ha actualizado. Recarga esta página para seguir usando la versión más reciente.",
+    "morty se ha actualizado. Recarga esta página para seguir usando la versión más reciente.",
   extensionUpdateNoticeWithVersion:
-    "Ophel Atlas se ha actualizado a la versión v{version}. Recarga esta página para seguir usando la versión más reciente.",
+    "morty se ha actualizado a la versión v{version}. Recarga esta página para seguir usando la versión más reciente.",
   extensionUpdateNoticeAction: "Recargar página",
   releaseNotesKicker: "Novedades",
-  releaseNotesTitle: "Ophel Atlas v{version}",
+  releaseNotesTitle: "morty v{version}",
   releaseNotesPublishedOn: "Publicado el {date}",
   releaseNotesOpen: "Novedades",
   releaseNotesViewFull: "Ver changelog completo",
@@ -1669,7 +1657,4 @@ Dame el código y luego un resumen de mejoras.`,
   discordDesc:
     "Únete a nuestra comunidad para hablar con otros usuarios, enviar comentarios y obtener las últimas noticias",
   joinDiscord: "Unirse al grupo",
-  kofiSupport: "Buy Me a Coffee",
-  kofiDesc: "Si Ophel te resulta útil, considera invitar a un café para apoyar al desarrollador",
-  kofiBtn: "Apoyar en Ko-fi",
 }

@@ -663,7 +663,7 @@ export const SETTINGS_SEARCH_ITEMS: SettingsSearchItem[] = [
   },
   {
     settingId: "prompt-quick-quote-enabled",
-    title: "Ophel 选区引用",
+    title: "morty 选区引用",
     keywords: ["prompt", "quote", "quick quote", "selection", "引用", "选区引用", "悬浮条"],
   },
   {
@@ -733,7 +733,7 @@ export const SETTINGS_SEARCH_ITEMS: SettingsSearchItem[] = [
   },
   {
     settingId: "layout-panel-avoidance-enabled",
-    title: "智能避让 Ophel 面板",
+    title: "智能避让 morty 面板",
     keywords: ["layout", "panel avoidance", "smart layout", "遮挡", "避让", "面板"],
   },
   {

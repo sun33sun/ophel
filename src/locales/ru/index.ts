@@ -1,15 +1,12 @@
 export const ru = {
-  panelTitle: "Ophel",
+  panelTitle: "morty",
 
   // Disclaimer Modal
   welcomeSlogan: "Преимущества ИИ под рукой",
   disclaimerTitle: "Правовое уведомление",
   disclaimerText:
-    "Это расширение является инструментом общего назначения и может не поддерживать все эксклюзивные функции конкретных сайтов. Оно зависит от структуры сторонних страниц; если обновления нарушат работу, сообщите об этом через GitHub Issues для быстрого исправления.",
-  disclaimerWarning:
-    "Пожалуйста, не оставляйте негативные отзывы в магазине из-за проблем, вызванных изменениями на сторонних сайтах. Благодарим за понимание и поддержку!",
-  communityMotto: "Хочешь идти быстро — иди один. Хочешь идти далеко — идите вместе.",
-  welcomeJoin: "Добро пожаловать в Ophel",
+    "Это расширение является инструментом общего назначения и может не поддерживать все эксклюзивные функции конкретных сайтов. Изменения структуры сторонних страниц могут повлиять на его работу.",
+  welcomeJoin: "Добро пожаловать в morty",
   agreeButton: "Я понимаю и согласен",
 
   tabPrompts: "Промпты",
@@ -144,22 +141,13 @@ export const ru = {
   projectLinks: "Ссылки",
   githubRepository: "Репозиторий GitHub",
   githubDesc: "Код, ошибки или вклад в проект",
-  giveStar: "Поставить звезду на GitHub",
   projectWebsite: "Сайт",
   websiteDesc: "Документация и руководства",
   visitWebsite: "Перейти на сайт",
-  rateAndReview: "Нравится Ophel?",
-  rateDesc: "Если вам нравится Ophel, пожалуйста, поставьте нам 5 звезд! Это очень помогает нам.",
-  chromeStore: "Интернет-магазин Chrome",
-  firefoxAddons: "Дополнение Firefox",
-  edgeAddons: "Дополнение Edge",
-  greasyFork: "Greasy Fork",
-  scriptCat: "ScriptCat",
-  reviewBtn: "Оценить",
   starBtn: "Star",
   credits: "Благодарности",
   devAndMaintain: "Разработка и поддержка",
-  creditsDesc: "Спасибо всем участникам. Ophel использует отличные open-source проекты.",
+  creditsDesc: "Спасибо всем участникам. morty использует отличные open-source проекты.",
   privacyTitle: "Конфиденциальность",
   reportIssue: "Сообщить об ошибке",
   changelog: "История изменений",
@@ -466,10 +454,10 @@ export const ru = {
   quickQuoteReply: "Ответ с цитатой",
   quickQuoteChainQueueSource: "Chain: {title} · {index}/{total}",
   quickQuoteSettingsTitle: "Цитата выделения",
-  quickQuoteSettingsDesc: "Управляет показом всплывающего меню цитаты Ophel на совместимых сайтах.",
-  quickQuoteEnabledLabel: "Цитата выделения Ophel",
+  quickQuoteSettingsDesc: "Управляет показом всплывающего меню цитаты morty на совместимых сайтах.",
+  quickQuoteEnabledLabel: "Цитата выделения morty",
   quickQuoteEnabledDesc:
-    "Если включено, совместимые сайты показывают меню цитаты Ophel после выделения текста. Сайты с нативным меню цитаты остаются под управлением сайта.",
+    "Если включено, совместимые сайты показывают меню цитаты morty после выделения текста. Сайты с нативным меню цитаты остаются под управлением сайта.",
   copied: "Скопировано",
   cleared: "Очищено",
   refreshed: "Обновлено",
@@ -528,7 +516,7 @@ export const ru = {
   themeSettingsDesc: "Темы для светлого/темного режимов",
   syncNativePageThemeLabel: "Синхронизировать нативные цвета страницы",
   syncNativePageThemeDesc:
-    "Светлый/тёмный режим сайта всегда следует за Ophel. Включите это, чтобы дополнительно менять некоторые цвета нативных элементов (работает только на части сайтов).",
+    "Светлый/тёмный режим сайта всегда следует за morty. Включите это, чтобы дополнительно менять некоторые цвета нативных элементов (работает только на части сайтов).",
   themeLight: "Светлая",
   themeSystem: "Система",
   customCSS: "CSS-стили",
@@ -629,7 +617,7 @@ export const ru = {
   enablePageWidth: "Включить расширение",
   panelAvoidanceTitle: "Умный обход",
   betaBadge: "Beta",
-  panelAvoidanceLabel: "Обходить панель Ophel",
+  panelAvoidanceLabel: "Обходить панель morty",
   panelAvoidanceDesc:
     "Автоматически подстраивает область контента текущего сайта, пока панель открыта; отключается на узких экранах.",
   widthValue: "Ширина",
@@ -1604,12 +1592,12 @@ export const ru = {
     "Скрыть отказ от ответственности, рекламу, кнопки загрузки и другие лишние элементы для более чистого интерфейса (настраивается индивидуально для каждого сайта)",
   extensionUpdateNoticeKicker: "Расширение обновлено",
   extensionUpdateNotice:
-    "Ophel Atlas обновлён. Перезагрузите эту страницу, чтобы продолжить пользоваться последней версией.",
+    "morty обновлён. Перезагрузите эту страницу, чтобы продолжить пользоваться последней версией.",
   extensionUpdateNoticeWithVersion:
-    "Ophel Atlas обновлён до версии v{version}. Перезагрузите эту страницу, чтобы продолжить пользоваться последней версией.",
+    "morty обновлён до версии v{version}. Перезагрузите эту страницу, чтобы продолжить пользоваться последней версией.",
   extensionUpdateNoticeAction: "Перезагрузить страницу",
   releaseNotesKicker: "Что нового",
-  releaseNotesTitle: "Ophel Atlas v{version}",
+  releaseNotesTitle: "morty v{version}",
   releaseNotesPublishedOn: "Выпущено {date}",
   releaseNotesOpen: "Что нового",
   releaseNotesViewFull: "Полный changelog",
@@ -1667,7 +1655,4 @@ export const ru = {
   discordDesc:
     "Присоединяйтесь к нашему сообществу, чтобы общаться с другими пользователями, оставлять отзывы и получать последние новости",
   joinDiscord: "Присоединиться",
-  kofiSupport: "Buy Me a Coffee",
-  kofiDesc: "Если Ophel оказался вам полезен, вы можете угостить разработчика кофе",
-  kofiBtn: "Поддержать на Ko-fi",
 }

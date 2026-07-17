@@ -48,7 +48,7 @@ const resolveReleaseNotesAssetUrl = (source: string): string => {
 }
 
 const renderReleaseNotesMarkdown = (content: string): string =>
-  createSafeHTML(renderMarkdown(content, false, { linkGithubReferences: true }))
+  createSafeHTML(renderMarkdown(content, false))
 
 const createMarkdownBlock = (key: string, content: string): ReleaseNotesContentBlock => ({
   key,

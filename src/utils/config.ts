@@ -7,7 +7,7 @@
 export const APP_NAME = "ophel"
 
 // 应用显示名称
-export const APP_DISPLAY_NAME = "Ophel Atlas"
+export const APP_DISPLAY_NAME = "morty"
 
 const isUserscript = typeof __PLATFORM__ !== "undefined" && __PLATFORM__ === "userscript"
 

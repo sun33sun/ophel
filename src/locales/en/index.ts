@@ -1,14 +1,11 @@
 export const en = {
-  panelTitle: "Ophel",
+  panelTitle: "morty",
 
   // Disclaimer Modal
   welcomeSlogan: "AI's Benefit, Within Reach",
   disclaimerTitle: "Notice",
   disclaimerText:
-    "This extension is a general-purpose tool and may not support every unique feature of specific sites. It relies on third-party page structures; if updates break functionality, please report via GitHub Issues for a prompt fix.",
-  disclaimerWarning:
-    "Please do not leave negative reviews in the generic store for issues caused by third-party site changes. Thank you for your understanding and support!",
-  communityMotto: "If you want to go fast, go alone. If you want to go far, go together.",
+    "This extension is a general-purpose tool and may not support every unique feature of specific sites. Changes to third-party page structures may affect functionality.",
   welcomeJoin: "Welcome to",
   agreeButton: "I Understand and Agree",
 
@@ -152,17 +149,8 @@ export const en = {
   projectLinks: "Project Links",
   githubRepository: "GitHub Repository",
   communityAndSupport: "Community & Support",
-  rateAndReview: "Love Ophel?",
-  rateDesc: "If you enjoy using Ophel, please give us a 5-star rating! It helps us a lot.",
-  chromeStore: "Chrome Store",
-  firefoxAddons: "Firefox Add-on",
-  edgeAddons: "Edge Add-on",
-  greasyFork: "Greasy Fork",
-  scriptCat: "ScriptCat",
-  reviewBtn: "Review",
   starBtn: "Star",
   githubDesc: "View source code, report issues, or contribute",
-  giveStar: "Star on GitHub",
   projectWebsite: "Official Website",
   websiteDesc: "View documentation, guides, and more",
   visitWebsite: "Visit Website",
@@ -477,10 +465,10 @@ export const en = {
   quickQuoteChainQueueSource: "Chain: {title} · {index}/{total}",
   quickQuoteSettingsTitle: "Selection Quote",
   quickQuoteSettingsDesc:
-    "Control whether Ophel shows its selection quote popover on compatible sites.",
-  quickQuoteEnabledLabel: "Ophel selection quote",
+    "Control whether morty shows its selection quote popover on compatible sites.",
+  quickQuoteEnabledLabel: "morty selection quote",
   quickQuoteEnabledDesc:
-    "When enabled, compatible sites show the Ophel quote popover after text selection. Sites with native quote popovers are left to the site.",
+    "When enabled, compatible sites show the morty quote popover after text selection. Sites with native quote popovers are left to the site.",
   copied: "Copied to clipboard",
   cleared: "Content cleared",
   refreshed: "Refreshed",
@@ -543,7 +531,7 @@ export const en = {
   themeSettingsDesc: "Choose presets for light and dark mode",
   syncNativePageThemeLabel: "Sync Native Page Colors",
   syncNativePageThemeDesc:
-    "The site's light/dark mode always follows Ophel. Enable this to also adjust some native element colors (works only on some sites).",
+    "The site's light/dark mode always follows morty. Enable this to also adjust some native element colors (works only on some sites).",
   themeLight: "Light",
   themeSystem: "System",
   customCSS: "Custom Styles",
@@ -655,7 +643,7 @@ export const en = {
   enablePageWidth: "Enable Page Widening",
   panelAvoidanceTitle: "Smart Avoidance",
   betaBadge: "Beta",
-  panelAvoidanceLabel: "Avoid Ophel panel",
+  panelAvoidanceLabel: "Avoid morty panel",
   panelAvoidanceDesc:
     "Automatically adjusts the current site's content area while the panel is open; disabled on narrow screens.",
   widthValue: "Width Value",
@@ -1623,12 +1611,12 @@ Please output the optimized code block directly, followed by a brief summary of 
     "Hide disclaimers, ads, download buttons, and other clutter for a cleaner interface (configured independently for each site)",
   extensionUpdateNoticeKicker: "Extension updated",
   extensionUpdateNotice:
-    "Ophel Atlas has been updated. Reload this page to keep using the latest version.",
+    "morty has been updated. Reload this page to keep using the latest version.",
   extensionUpdateNoticeWithVersion:
-    "Ophel Atlas has been updated to v{version}. Reload this page to keep using the latest version.",
+    "morty has been updated to v{version}. Reload this page to keep using the latest version.",
   extensionUpdateNoticeAction: "Reload page",
   releaseNotesKicker: "What's new",
-  releaseNotesTitle: "Ophel Atlas v{version}",
+  releaseNotesTitle: "morty v{version}",
   releaseNotesPublishedOn: "Released on {date}",
   releaseNotesOpen: "What's New",
   releaseNotesViewFull: "View full changelog",
@@ -1682,7 +1670,4 @@ Please output the optimized code block directly, followed by a brief summary of 
   discordDesc:
     "Join our community to chat with other users, provide feedback, and get the latest updates",
   joinDiscord: "Join Discord",
-  kofiSupport: "Buy Me a Coffee",
-  kofiDesc: "If Ophel is helpful to you, please consider buying a coffee to support the developer",
-  kofiBtn: "Support on Ko-fi",
 }

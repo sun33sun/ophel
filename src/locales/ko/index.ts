@@ -1,15 +1,12 @@
 export const ko = {
-  panelTitle: "Ophel",
+  panelTitle: "morty",
 
   // Disclaimer Modal
   welcomeSlogan: "AI의 혜택을 더 가까이",
   disclaimerTitle: "면책 공지",
   disclaimerText:
-    "본 확장 프로그램은 범용 도구이며 특정 사이트의 모든 고유 기능을 지원하지 않을 수 있습니다. 타사 페이지 구조에 의존하므로 업데이트로 인해 기능이 중단될 경우 GitHub Issues를 통해 보고해 주시면 신속히 수정하겠습니다.",
-  disclaimerWarning:
-    "타사 사이트 변경으로 인한 문제에 대해 스토어에 부정적인 리뷰를 남기지 말아주세요. 이해와 지원에 감사드립니다!",
-  communityMotto: "빨리 가려면 혼자 가고, 멀리 가려면 함께 가라.",
-  welcomeJoin: "Ophel에 오신 것을 환영합니다",
+    "본 확장 프로그램은 범용 도구이며 특정 사이트의 모든 고유 기능을 지원하지 않을 수 있습니다. 타사 페이지 구조가 변경되면 기능에 영향을 줄 수 있습니다.",
+  welcomeJoin: "morty에 오신 것을 환영합니다",
   agreeButton: "이해했으며 동의합니다",
 
   tabPrompts: "프롬프트",
@@ -24,7 +21,7 @@ export const ko = {
   navFeatures: "기능",
   navPermissions: "권한 관리",
   navBackup: "데이터 관리",
-  navAbout: "Ophel 정보",
+  navAbout: "morty 정보",
 
   // ======== Options Page Titles & Descriptions ========
   // Site Settings
@@ -147,18 +144,9 @@ export const ko = {
   projectLinks: "프로젝트 링크",
   githubRepository: "GitHub 저장소",
   githubDesc: "소스 코드 확인, 문제 보고 또는 기여",
-  giveStar: "GitHub에서 스타 주기",
   projectWebsite: "공식 웹사이트",
   websiteDesc: "문서, 가이드 등 확인",
   visitWebsite: "웹사이트 방문",
-  rateAndReview: "Ophel 응원하기",
-  rateDesc: "Ophel이 마음에 드신다면 스토어에서 별 5개 평가를 부탁드립니다! 개발에 큰 힘이 됩니다.",
-  chromeStore: "Chrome 스토어",
-  firefoxAddons: "Firefox 애드온",
-  edgeAddons: "Edge 애드온",
-  greasyFork: "Greasy Fork",
-  scriptCat: "ScriptCat",
-  reviewBtn: "평가",
   starBtn: "스타",
   credits: "크레딧",
   devAndMaintain: "개발 및 유지 관리",
@@ -468,10 +456,10 @@ export const ko = {
   quickQuoteReply: "인용 답변",
   quickQuoteChainQueueSource: "Chain: {title} · {index}/{total}",
   quickQuoteSettingsTitle: "선택 영역 인용",
-  quickQuoteSettingsDesc: "호환 사이트에서 Ophel 선택 영역 인용 팝오버를 표시할지 제어합니다.",
-  quickQuoteEnabledLabel: "Ophel 선택 영역 인용",
+  quickQuoteSettingsDesc: "호환 사이트에서 morty 선택 영역 인용 팝오버를 표시할지 제어합니다.",
+  quickQuoteEnabledLabel: "morty 선택 영역 인용",
   quickQuoteEnabledDesc:
-    "켜면 호환 사이트에서 텍스트 선택 후 Ophel 인용 팝오버가 표시됩니다. 기본 인용 팝오버가 있는 사이트는 사이트 자체에 맡깁니다.",
+    "켜면 호환 사이트에서 텍스트 선택 후 morty 인용 팝오버가 표시됩니다. 기본 인용 팝오버가 있는 사이트는 사이트 자체에 맡깁니다.",
   copied: "클립보드에 복사됨",
   cleared: "내용이 지워짐",
   refreshed: "새로고침됨",
@@ -531,7 +519,7 @@ export const ko = {
   themeSettingsDesc: "라이트 및 다크 모드용 프리셋 선택",
   syncNativePageThemeLabel: "네이티브 페이지 색상 동기화",
   syncNativePageThemeDesc:
-    "사이트의 라이트/다크 모드는 항상 Ophel을 따릅니다. 이 옵션을 켜면 일부 기본 요소 색상도 함께 조정합니다(일부 사이트에서만 동작).",
+    "사이트의 라이트/다크 모드는 항상 morty을 따릅니다. 이 옵션을 켜면 일부 기본 요소 색상도 함께 조정합니다(일부 사이트에서만 동작).",
   themeLight: "라이트",
   themeSystem: "시스템",
   customCSS: "사용자 정의 스타일",
@@ -631,7 +619,7 @@ export const ko = {
   enablePageWidth: "페이지 너비 확장 활성화",
   panelAvoidanceTitle: "스마트 회피",
   betaBadge: "Beta",
-  panelAvoidanceLabel: "Ophel 패널 피하기",
+  panelAvoidanceLabel: "morty 패널 피하기",
   panelAvoidanceDesc:
     "패널이 열려 있을 때 현재 사이트의 콘텐츠 영역을 자동으로 조정합니다. 좁은 화면에서는 자동으로 비활성화됩니다.",
   widthValue: "너비 값",
@@ -1599,12 +1587,12 @@ export const ko = {
     "면책 조항, 광고, 다운로드 버튼 등 불필요한 요소를 숨겨 더 깨끗한 인터페이스를 제공합니다 (각 사이트별 개별 설정)",
   extensionUpdateNoticeKicker: "확장 프로그램이 업데이트되었습니다",
   extensionUpdateNotice:
-    "Ophel Atlas가 업데이트되었습니다. 최신 버전을 계속 사용하려면 이 페이지를 새로고침하세요.",
+    "morty가 업데이트되었습니다. 최신 버전을 계속 사용하려면 이 페이지를 새로고침하세요.",
   extensionUpdateNoticeWithVersion:
-    "Ophel Atlas가 v{version}(으)로 업데이트되었습니다. 최신 버전을 계속 사용하려면 이 페이지를 새로고침하세요.",
+    "morty가 v{version}(으)로 업데이트되었습니다. 최신 버전을 계속 사용하려면 이 페이지를 새로고침하세요.",
   extensionUpdateNoticeAction: "페이지 새로고침",
   releaseNotesKicker: "새로운 기능",
-  releaseNotesTitle: "Ophel Atlas v{version}",
+  releaseNotesTitle: "morty v{version}",
   releaseNotesPublishedOn: "{date} 출시",
   releaseNotesOpen: "새로운 기능",
   releaseNotesViewFull: "전체 변경 사항 보기",
@@ -1655,7 +1643,4 @@ export const ko = {
   discordDesc:
     "커뮤니티에 참여하여 다른 사용자와 소통하고, 피드백을 제공하고, 최신 소식을 받아보세요",
   joinDiscord: "그룹 가입",
-  kofiSupport: "Buy Me a Coffee",
-  kofiDesc: "Ophel이 도움이 되었다면 개발자를 지원하기 위해 커피를 사주는 것을 고려해 주세요",
-  kofiBtn: "Ko-fi에서 후원하기",
 }

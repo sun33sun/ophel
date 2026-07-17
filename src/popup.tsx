@@ -6,15 +6,11 @@
 
 import { useEffect, useState } from "react"
 
-import { DiscordIcon } from "~components/icons/DiscordIcon"
-import { KofiIcon } from "~components/icons/KofiIcon"
 import { SettingsIcon } from "~components/icons/SettingsIcon"
-import { StarIcon } from "~components/icons/StarIcon"
 import { TimeIcon } from "~components/icons/TimeIcon"
 import { SUPPORTED_AI_PLATFORMS } from "~constants/defaults"
 import { Tooltip } from "~components/ui/Tooltip"
 import { SITE_ICONS } from "~constants/site-icons"
-import { getStoreInfo } from "~utils/getStoreInfo"
 import { setLanguage, t } from "~utils/i18n"
 import { MSG_START_NEW_CONVERSATION } from "~utils/messaging"
 import { version } from "../package.json"
@@ -162,8 +158,6 @@ function IndexPopup() {
   }
 
   // Fetch store info
-  const storeInfo = getStoreInfo()
-
   // Wait for language to be loaded before rendering
   if (!languageReady) {
     return (
@@ -181,10 +175,10 @@ function IndexPopup() {
           <div className="popup-header-left">
             <img
               src={chrome.runtime.getURL("assets/icon.png")}
-              alt="Ophel"
+              alt="morty"
               className="popup-logo"
             />
-            <span className="popup-title">Ophel Atlas</span>
+            <span className="popup-title">morty</span>
           </div>
           <Tooltip content={t("popupSettings")}>
             <button className="popup-settings-btn" onClick={openOptionsPage}>
@@ -271,48 +265,6 @@ function IndexPopup() {
       {/* Footer - fixed at bottom */}
       <div className="popup-footer">
         <span className="popup-version">v{version}</span>
-        <div className="popup-footer-actions">
-          <Tooltip content={t("rateAndReview")}>
-            <button
-              className="popup-action-pill review-btn icon-only"
-              onClick={() => openUrl(storeInfo.url)}>
-              {storeInfo.icon || <StarIcon size={16} />}
-            </button>
-          </Tooltip>
-
-          <Tooltip content={t("giveStar")}>
-            <button
-              className="popup-action-pill star-btn icon-only"
-              onClick={() => openUrl("https://github.com/urzeye/ophel")}>
-              <StarIcon size={16} />
-            </button>
-          </Tooltip>
-
-          <Tooltip content={t("kofiSupport")}>
-            <button
-              className="popup-action-pill kofi-btn icon-only"
-              onClick={() => openUrl("https://ko-fi.com/urzeye")}>
-              <KofiIcon size={16} />
-            </button>
-          </Tooltip>
-
-          <Tooltip content={t("discordCommunity")}>
-            <button
-              className="popup-action-pill discord-btn icon-only"
-              onClick={() => openUrl("https://discord.gg/rmPzb6Cx9u")}>
-              <DiscordIcon size={16} />
-            </button>
-          </Tooltip>
-        </div>
-        <div className="popup-footer-links">
-          <a
-            href="https://github.com/urzeye/ophel/issues"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="popup-feedback-link">
-            {t("popupFeedback")}
-          </a>
-        </div>
       </div>
 
       {/* Toast */}
